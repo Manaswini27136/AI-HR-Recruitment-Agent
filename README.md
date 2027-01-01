@@ -6,7 +6,7 @@ An AI-powered HR Recruitment Automation Agent developed using n8n. This workflow
 
 ## Workflow Architecture
 
-![HR Recruitment Agent](HR-Recruitment-Agent.png)
+![HR Recruitment Agent](/HR-Recruitment-Agent.png)
 
 ## Technologies Used
 
